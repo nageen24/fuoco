@@ -69,7 +69,7 @@ No environment variables are required for basic run. Add `.env.local` if you int
 
 ## Deploy on Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/fuoco)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/nageen24/fuoco)
 
 Or connect this repo in [Vercel](https://vercel.com) for automatic deployments on push.
 
