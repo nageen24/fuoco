@@ -262,7 +262,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-serif); margin: 0; padding: 0; 
 }
 
 /* ================ Footer (cream) ================ */
-#ws-footer { background-color: var(--cream); }
+#ws-footer { background-color: var(--cream); padding-top: 24px; }
 #ws-footer .footer-title {
   font-family: var(--font-serif); font-size: 18px; color: var(--dark);
   letter-spacing: 1.5px; margin-bottom: 20px;
